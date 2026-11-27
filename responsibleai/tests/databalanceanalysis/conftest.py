@@ -47,8 +47,8 @@ def adult_data_feature_balance_measures():
                     "1": -0.8738917288,
                 },
                 "LogLikelihoodRatio": {"0": 2.264674102, "1": 1.7462342396},
-                "TTest": {"0": -1.0210127581, "1": -0.3685341442},
-                "TTestPValue": {"0": 0.2466906059, "1": 0.3876079751},
+                "TTest": {"0": 0.0923579919, "1": 0.2653275462},
+                "TTestPValue": {"0": 0.4706847025, "1": 0.417445771},
             }
         )
     }
@@ -160,8 +160,8 @@ def expected_distribution_measures_ethnicity():
 @pytest.fixture(scope="session")
 def expected_feature_balance_measures_gender():
     # Note: Compared to SynapseML, this module does not compute n_pmi_y,
-    # n_pmi_xy, and s_pmi. However, this module does compute TTest and
-    # TTestPValue so their actual values are used.
+    # n_pmi_xy, and s_pmi. TTest matches SynapseML's TTESTGAP, and this
+    # module also computes TTestPValue, so its actual value is used.
     return {
         "ClassA": "Male",
         "ClassB": "Female",
@@ -172,8 +172,8 @@ def expected_feature_balance_measures_gender():
         "JaccardIndex": 0.20000000000000004,
         "KendallRankCorrelation": 0.18801108758923135,
         "LogLikelihoodRatio": 0.6931471805599454,
-        "TTest": -0.1855414423,
-        "TTestPValue": 0.4349585786,
+        "TTest": 0.19245008972987523,
+        "TTestPValue": 0.43258001375367583,
     }
 
 

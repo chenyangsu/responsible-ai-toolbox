@@ -191,7 +191,7 @@ def get_ttest_stat(
     :return: The t-test statistic of the feature.
     :rtype: float
     """
-    return (p_pos - (p_feature * p_pos)) / np.sqrt(p_feature * p_pos)
+    return (p_pos_feature - (p_feature * p_pos)) / np.sqrt(p_feature * p_pos)
 
 
 def get_ttest_pvalue(metric: float, num_unique_vals: int) -> float:
